@@ -20,7 +20,7 @@ description = "Read-only, MFA-protected AWS security audit CLI (portfolio projec
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "boto3==1.43.110",   # AWS SDK for Python: how we talk to AWS
+    "boto3==1.44.13",   # AWS SDK for Python: how we talk to AWS
     "rich==15.0.0",      # pretty, colored tables in the terminal
 ]
 
