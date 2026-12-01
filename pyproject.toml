@@ -26,8 +26,8 @@ dependencies = [
 
 [project.optional-dependencies]
 # moto fakes AWS locally. Needed for --demo mode and for tests.
-demo = ["moto[ec2,iam,s3]==5.2.3"]
-dev = ["moto[ec2,iam,s3]==5.2.3", "pytest==9.1.1"]
+demo = ["moto[ec2,iam,s3]==5.2.6"]
+dev = ["moto[ec2,iam,s3]==5.2.6", "pytest==9.1.1"]
 
 [project.scripts]
 # After install, typing `cloudguard` runs cloudguard/cli.py:main()
